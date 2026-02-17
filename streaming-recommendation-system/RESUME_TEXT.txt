@@ -1,0 +1,10 @@
+Streaming Subscription Recommendation System | Java, Data Structures, Algorithms | 2025
+GitHub: github.com/zunaidarbaaz6-bot/streaming-recommendation-system
+
+• Implemented Spell Checker using Levenshtein Edit Distance (Dynamic Programming) with O(m×n) complexity, suggesting corrections within edit distance of 2
+
+• Built Search Frequency tracker using HashMap achieving O(1) average insertion and lookup, with timestamp-based history and top-N statistics reporting
+
+• Developed Trie-based Word Completion enabling O(k) prefix lookups for real-time autocomplete suggestions across streaming service vocabulary
+
+• Collaborated in 5-member team to integrate TF-IDF Page Ranking, Inverted Indexing, and Regex Validation across 19 subscription plans from 4 streaming services
